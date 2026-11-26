@@ -1,0 +1,6 @@
+Export original images from Figma:
+portrait.png - the photo in the rotated white card
+logo.svg - the top-left brand logo
+resume.pdf - your own resume document
+
+The original Figma download links were inaccessible, so these assets are not included.
